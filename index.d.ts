@@ -45,7 +45,7 @@ export type BackgroundColor =
 
 export type TextMode =
 	| 'blink'
-	| 'bright'
+	| 'bold'
 	| 'dim'
 	| 'doubleUnderscore'
 	| 'hidden'

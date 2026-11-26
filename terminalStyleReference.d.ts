@@ -2,7 +2,7 @@ export type TerminalStyleReference = {
 	reset: string;
 	mode: {
 		blink: string;
-		bright: string;
+		bold: string;
 		dim: string;
 		doubleUnderscore: string;
 		hidden: string;

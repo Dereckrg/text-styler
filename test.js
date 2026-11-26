@@ -131,12 +131,20 @@ console.log([
 		6
 	)
 ]);
-
+console.time('removeStyle');
 console.log(
 	textStyler.removeStyle(
-		'ABC\x1B[100mABC\x1B[100m\x1B[100m\x1B[100mABC\x1B[100m\x1B[100m\x1B[0m'
+		'ABC\x1B[100mABC\x1B[100m\x1B[100m\x1B[100mABC\x1B[100m\x1B[100m\x1B[0mABC\x1B[100mABC\x1B[100m\x1B[100m\x1B[100mABC\x1B[100m\x1B[100m\x1B[0mABC\x1B[100mABC\x1B[100m\x1B[100m\x1B[100mABC\x1B[100m\x1B[100m\x1B[0m'
 	)
 );
+console.timeEnd('removeStyle');
+console.time('removeAnsiEscapeCodes');
+console.log(
+	textStyler.removeANSIEscapeCodes(
+		'ABC\x1B[100mABC\x1B[100m\x1B[100m\x1B[100mABC\x1B[100m\x1B[100m\x1B[0mABC\x1B[100mABC\x1B[100m\x1B[100m\x1B[100mABC\x1B[100m\x1B[100m\x1B[0mABC\x1B[100mABC\x1B[100m\x1B[100m\x1B[100mABC\x1B[100m\x1B[100m\x1B[0m'
+	)
+);
+console.timeEnd('removeAnsiEscapeCodes');
 
 console.log('PAD START');
 

@@ -3,7 +3,7 @@ const terminalStyleReference = {
 	mode: {
 		none: '',
 		blink: '\x1b[5m',
-		bright: '\x1b[1m',
+		bold: '\x1b[1m',
 		dim: '\x1b[2m',
 		doubleUnderscore: '\x1B[21m',
 		hidden: '\x1b[8m',

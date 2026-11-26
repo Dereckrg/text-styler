@@ -122,6 +122,8 @@ class TextStyler {
 		escapeCodes: string[];
 	};
 
+	length(text: string): number;
+
 	slice(text: string, start: number, end?: number): string;
 
 	padStart(text: string, maxLength: number, fillString: string): string;
